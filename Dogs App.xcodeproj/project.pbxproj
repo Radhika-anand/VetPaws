@@ -1,0 +1,937 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F7B25D35770849124DB7EBB /* Pods_Dogs_App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 27FA4C7918FEA3258C35888E /* Pods_Dogs_App.framework */; };
+		4F0A422098BB8010AD74CA8D /* Pods_Dogs_AppTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EC665F3BD3773F0083B53200 /* Pods_Dogs_AppTests.framework */; };
+		7278DBE42D3FAEEE003F8C57 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DBE32D3FAEEE003F8C57 /* AppDelegate.swift */; };
+		7278DBE62D3FAEEE003F8C57 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DBE52D3FAEEE003F8C57 /* SceneDelegate.swift */; };
+		7278DBE82D3FAEEE003F8C57 /* AllBreedsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DBE72D3FAEEE003F8C57 /* AllBreedsVC.swift */; };
+		7278DBEB2D3FAEEE003F8C57 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7278DBE92D3FAEEE003F8C57 /* Main.storyboard */; };
+		7278DBED2D3FAEF0003F8C57 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7278DBEC2D3FAEF0003F8C57 /* Assets.xcassets */; };
+		7278DBF02D3FAEF0003F8C57 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7278DBEE2D3FAEF0003F8C57 /* LaunchScreen.storyboard */; };
+		7278DBFB2D3FAEF0003F8C57 /* Dogs_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DBFA2D3FAEF0003F8C57 /* Dogs_AppTests.swift */; };
+		7278DC052D3FAEF0003F8C57 /* Dogs_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DC042D3FAEF0003F8C57 /* Dogs_AppUITests.swift */; };
+		7278DC072D3FAEF0003F8C57 /* Dogs_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DC062D3FAEF0003F8C57 /* Dogs_AppUITestsLaunchTests.swift */; };
+		7278DC172D3FAFA5003F8C57 /* Api.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DC162D3FAFA5003F8C57 /* Api.swift */; };
+		7278DC192D3FB593003F8C57 /* ApiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7278DC182D3FB593003F8C57 /* ApiManager.swift */; };
+		A06B6A3640847DE54A9F3157 /* Pods_Dogs_App_Dogs_AppUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA174BEF1D568FA411D722D4 /* Pods_Dogs_App_Dogs_AppUITests.framework */; };
+		B2100D152D42507F00AF6831 /* DogsDatabase.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = B2100D132D42507F00AF6831 /* DogsDatabase.xcdatamodeld */; };
+		B2100D1F2D42BAFB00AF6831 /* SelectBreedVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100D1E2D42BAFB00AF6831 /* SelectBreedVC.swift */; };
+		B2100D212D42BB5300AF6831 /* SelectBreedTVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100D202D42BB5300AF6831 /* SelectBreedTVC.swift */; };
+		B2100D232D4395CA00AF6831 /* ErrorHandlerImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100D222D4395C700AF6831 /* ErrorHandlerImpl.swift */; };
+		B2100D272D43965000AF6831 /* ResponseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100D262D43964F00AF6831 /* ResponseHandler.swift */; };
+		B2100D2C2D43A02A00AF6831 /* SnackBarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100D2B2D43A02800AF6831 /* SnackBarManager.swift */; };
+		B262C4B32D40D63A008E3578 /* ConstantClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4B22D40D63A008E3578 /* ConstantClass.swift */; };
+		B262C4B62D40F434008E3578 /* AllBreedsCVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4B52D40F434008E3578 /* AllBreedsCVC.swift */; };
+		B262C4B92D40F4BD008E3578 /* ExtensionClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4B82D40F4BD008E3578 /* ExtensionClass.swift */; };
+		B262C4BB2D40F67C008E3578 /* BreedsResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4BA2D40F67C008E3578 /* BreedsResponseModel.swift */; };
+		B262C4BE2D40F73B008E3578 /* AllBreedsVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4BD2D40F73B008E3578 /* AllBreedsVM.swift */; };
+		B262C4C02D40FF1D008E3578 /* ViewControllerHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4BF2D40FF1D008E3578 /* ViewControllerHelper.swift */; };
+		B262C4C22D410D8D008E3578 /* CommonParams.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4C12D410D8D008E3578 /* CommonParams.swift */; };
+		B262C4C42D411CD2008E3578 /* BreedImagesVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4C32D411CD2008E3578 /* BreedImagesVC.swift */; };
+		B262C4C62D411D82008E3578 /* BreedImagesVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4C52D411D82008E3578 /* BreedImagesVM.swift */; };
+		B262C4C82D411E4C008E3578 /* DogImagesModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4C72D411E4C008E3578 /* DogImagesModel.swift */; };
+		B262C4CA2D421F3D008E3578 /* UIViewControllerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = B262C4C92D421F3D008E3578 /* UIViewControllerExtension.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7278DBF72D3FAEF0003F8C57 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7278DBD82D3FAEEE003F8C57 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7278DBDF2D3FAEEE003F8C57;
+			remoteInfo = "Dogs App";
+		};
+		7278DC012D3FAEF0003F8C57 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7278DBD82D3FAEEE003F8C57 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7278DBDF2D3FAEEE003F8C57;
+			remoteInfo = "Dogs App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03BF5FA3715336EAB97D79EE /* Pods-Dogs App-Dogs AppUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Dogs App-Dogs AppUITests.debug.xcconfig"; path = "Target Support Files/Pods-Dogs App-Dogs AppUITests/Pods-Dogs App-Dogs AppUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		1ADF8D013F140D576E6D147D /* Pods-Dogs App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Dogs App.debug.xcconfig"; path = "Target Support Files/Pods-Dogs App/Pods-Dogs App.debug.xcconfig"; sourceTree = "<group>"; };
+		27FA4C7918FEA3258C35888E /* Pods_Dogs_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Dogs_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		49D61E70B40542D415A69117 /* Pods-Dogs App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Dogs App.release.xcconfig"; path = "Target Support Files/Pods-Dogs App/Pods-Dogs App.release.xcconfig"; sourceTree = "<group>"; };
+		6F04D330F9C19678B7A675C9 /* Pods-Dogs AppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Dogs AppTests.debug.xcconfig"; path = "Target Support Files/Pods-Dogs AppTests/Pods-Dogs AppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		7278DBE02D3FAEEE003F8C57 /* Dogs App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Dogs App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7278DBE32D3FAEEE003F8C57 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7278DBE52D3FAEEE003F8C57 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		7278DBE72D3FAEEE003F8C57 /* AllBreedsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllBreedsVC.swift; sourceTree = "<group>"; };
+		7278DBEA2D3FAEEE003F8C57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		7278DBEC2D3FAEF0003F8C57 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7278DBEF2D3FAEF0003F8C57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7278DBF12D3FAEF0003F8C57 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7278DBF62D3FAEF0003F8C57 /* Dogs AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Dogs AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7278DBFA2D3FAEF0003F8C57 /* Dogs_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dogs_AppTests.swift; sourceTree = "<group>"; };
+		7278DC002D3FAEF0003F8C57 /* Dogs AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Dogs AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7278DC042D3FAEF0003F8C57 /* Dogs_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dogs_AppUITests.swift; sourceTree = "<group>"; };
+		7278DC062D3FAEF0003F8C57 /* Dogs_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dogs_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		7278DC162D3FAFA5003F8C57 /* Api.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Api.swift; sourceTree = "<group>"; };
+		7278DC182D3FB593003F8C57 /* ApiManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiManager.swift; sourceTree = "<group>"; };
+		A4F6DB2CB32E7DD2AD6154AB /* Pods-Dogs AppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Dogs AppTests.release.xcconfig"; path = "Target Support Files/Pods-Dogs AppTests/Pods-Dogs AppTests.release.xcconfig"; sourceTree = "<group>"; };
+		AA174BEF1D568FA411D722D4 /* Pods_Dogs_App_Dogs_AppUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Dogs_App_Dogs_AppUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2100D142D42507F00AF6831 /* DogsDatabase.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = DogsDatabase.xcdatamodel; sourceTree = "<group>"; };
+		B2100D1E2D42BAFB00AF6831 /* SelectBreedVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectBreedVC.swift; sourceTree = "<group>"; };
+		B2100D202D42BB5300AF6831 /* SelectBreedTVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectBreedTVC.swift; sourceTree = "<group>"; };
+		B2100D222D4395C700AF6831 /* ErrorHandlerImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorHandlerImpl.swift; sourceTree = "<group>"; };
+		B2100D262D43964F00AF6831 /* ResponseHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseHandler.swift; sourceTree = "<group>"; };
+		B2100D2B2D43A02800AF6831 /* SnackBarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnackBarManager.swift; sourceTree = "<group>"; };
+		B262C4B22D40D63A008E3578 /* ConstantClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstantClass.swift; sourceTree = "<group>"; };
+		B262C4B52D40F434008E3578 /* AllBreedsCVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllBreedsCVC.swift; sourceTree = "<group>"; };
+		B262C4B82D40F4BD008E3578 /* ExtensionClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionClass.swift; sourceTree = "<group>"; };
+		B262C4BA2D40F67C008E3578 /* BreedsResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedsResponseModel.swift; sourceTree = "<group>"; };
+		B262C4BD2D40F73B008E3578 /* AllBreedsVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllBreedsVM.swift; sourceTree = "<group>"; };
+		B262C4BF2D40FF1D008E3578 /* ViewControllerHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewControllerHelper.swift; sourceTree = "<group>"; };
+		B262C4C12D410D8D008E3578 /* CommonParams.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonParams.swift; sourceTree = "<group>"; };
+		B262C4C32D411CD2008E3578 /* BreedImagesVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedImagesVC.swift; sourceTree = "<group>"; };
+		B262C4C52D411D82008E3578 /* BreedImagesVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedImagesVM.swift; sourceTree = "<group>"; };
+		B262C4C72D411E4C008E3578 /* DogImagesModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DogImagesModel.swift; sourceTree = "<group>"; };
+		B262C4C92D421F3D008E3578 /* UIViewControllerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIViewControllerExtension.swift; sourceTree = "<group>"; };
+		EC665F3BD3773F0083B53200 /* Pods_Dogs_AppTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Dogs_AppTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F489372DE07440DECC30E01E /* Pods-Dogs App-Dogs AppUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Dogs App-Dogs AppUITests.release.xcconfig"; path = "Target Support Files/Pods-Dogs App-Dogs AppUITests/Pods-Dogs App-Dogs AppUITests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7278DBDD2D3FAEEE003F8C57 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F7B25D35770849124DB7EBB /* Pods_Dogs_App.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7278DBF32D3FAEF0003F8C57 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F0A422098BB8010AD74CA8D /* Pods_Dogs_AppTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7278DBFD2D3FAEF0003F8C57 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A06B6A3640847DE54A9F3157 /* Pods_Dogs_App_Dogs_AppUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		66B984C1F77CB4017DCEC17E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				27FA4C7918FEA3258C35888E /* Pods_Dogs_App.framework */,
+				AA174BEF1D568FA411D722D4 /* Pods_Dogs_App_Dogs_AppUITests.framework */,
+				EC665F3BD3773F0083B53200 /* Pods_Dogs_AppTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7278DBD72D3FAEEE003F8C57 = {
+			isa = PBXGroup;
+			children = (
+				7278DBE22D3FAEEE003F8C57 /* Dogs App */,
+				7278DBF92D3FAEF0003F8C57 /* Dogs AppTests */,
+				7278DC032D3FAEF0003F8C57 /* Dogs AppUITests */,
+				7278DBE12D3FAEEE003F8C57 /* Products */,
+				B8B0B3EB43F6F8D572BD1EB5 /* Pods */,
+				66B984C1F77CB4017DCEC17E /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		7278DBE12D3FAEEE003F8C57 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7278DBE02D3FAEEE003F8C57 /* Dogs App.app */,
+				7278DBF62D3FAEF0003F8C57 /* Dogs AppTests.xctest */,
+				7278DC002D3FAEF0003F8C57 /* Dogs AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7278DBE22D3FAEEE003F8C57 /* Dogs App */ = {
+			isa = PBXGroup;
+			children = (
+				B2100D022D4244CE00AF6831 /* CoreData */,
+				B262C4BC2D40F6F0008E3578 /* ViewModels */,
+				B262C4B42D40F3DC008E3578 /* Xibs */,
+				B262C4B12D40D627008E3578 /* Constant */,
+				B262C4AE2D40D536008E3578 /* Models */,
+				7278DC152D3FAF6A003F8C57 /* HelperClasses */,
+				7278DC132D3FAF2F003F8C57 /* DelegateClasses */,
+				7278DC142D3FAF45003F8C57 /* ViewControllers */,
+				7278DBE92D3FAEEE003F8C57 /* Main.storyboard */,
+				7278DBEC2D3FAEF0003F8C57 /* Assets.xcassets */,
+				7278DBEE2D3FAEF0003F8C57 /* LaunchScreen.storyboard */,
+				7278DBF12D3FAEF0003F8C57 /* Info.plist */,
+			);
+			path = "Dogs App";
+			sourceTree = "<group>";
+		};
+		7278DBF92D3FAEF0003F8C57 /* Dogs AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				7278DBFA2D3FAEF0003F8C57 /* Dogs_AppTests.swift */,
+			);
+			path = "Dogs AppTests";
+			sourceTree = "<group>";
+		};
+		7278DC032D3FAEF0003F8C57 /* Dogs AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				7278DC042D3FAEF0003F8C57 /* Dogs_AppUITests.swift */,
+				7278DC062D3FAEF0003F8C57 /* Dogs_AppUITestsLaunchTests.swift */,
+			);
+			path = "Dogs AppUITests";
+			sourceTree = "<group>";
+		};
+		7278DC132D3FAF2F003F8C57 /* DelegateClasses */ = {
+			isa = PBXGroup;
+			children = (
+				7278DBE32D3FAEEE003F8C57 /* AppDelegate.swift */,
+				7278DBE52D3FAEEE003F8C57 /* SceneDelegate.swift */,
+			);
+			path = DelegateClasses;
+			sourceTree = "<group>";
+		};
+		7278DC142D3FAF45003F8C57 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				7278DBE72D3FAEEE003F8C57 /* AllBreedsVC.swift */,
+				B2100D1E2D42BAFB00AF6831 /* SelectBreedVC.swift */,
+				B262C4C32D411CD2008E3578 /* BreedImagesVC.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		7278DC152D3FAF6A003F8C57 /* HelperClasses */ = {
+			isa = PBXGroup;
+			children = (
+				B262C4B72D40F4AA008E3578 /* ApiHandling */,
+				B262C4B82D40F4BD008E3578 /* ExtensionClass.swift */,
+				B262C4C92D421F3D008E3578 /* UIViewControllerExtension.swift */,
+				B262C4C12D410D8D008E3578 /* CommonParams.swift */,
+				B2100D2B2D43A02800AF6831 /* SnackBarManager.swift */,
+				B262C4BF2D40FF1D008E3578 /* ViewControllerHelper.swift */,
+			);
+			path = HelperClasses;
+			sourceTree = "<group>";
+		};
+		B2100D022D4244CE00AF6831 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				B2100D132D42507F00AF6831 /* DogsDatabase.xcdatamodeld */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		B262C4AE2D40D536008E3578 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B262C4BA2D40F67C008E3578 /* BreedsResponseModel.swift */,
+				B262C4C72D411E4C008E3578 /* DogImagesModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B262C4B12D40D627008E3578 /* Constant */ = {
+			isa = PBXGroup;
+			children = (
+				B262C4B22D40D63A008E3578 /* ConstantClass.swift */,
+			);
+			path = Constant;
+			sourceTree = "<group>";
+		};
+		B262C4B42D40F3DC008E3578 /* Xibs */ = {
+			isa = PBXGroup;
+			children = (
+				B262C4B52D40F434008E3578 /* AllBreedsCVC.swift */,
+				B2100D202D42BB5300AF6831 /* SelectBreedTVC.swift */,
+			);
+			path = Xibs;
+			sourceTree = "<group>";
+		};
+		B262C4B72D40F4AA008E3578 /* ApiHandling */ = {
+			isa = PBXGroup;
+			children = (
+				7278DC162D3FAFA5003F8C57 /* Api.swift */,
+				7278DC182D3FB593003F8C57 /* ApiManager.swift */,
+				B2100D262D43964F00AF6831 /* ResponseHandler.swift */,
+				B2100D222D4395C700AF6831 /* ErrorHandlerImpl.swift */,
+			);
+			path = ApiHandling;
+			sourceTree = "<group>";
+		};
+		B262C4BC2D40F6F0008E3578 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B262C4BD2D40F73B008E3578 /* AllBreedsVM.swift */,
+				B262C4C52D411D82008E3578 /* BreedImagesVM.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B8B0B3EB43F6F8D572BD1EB5 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				1ADF8D013F140D576E6D147D /* Pods-Dogs App.debug.xcconfig */,
+				49D61E70B40542D415A69117 /* Pods-Dogs App.release.xcconfig */,
+				03BF5FA3715336EAB97D79EE /* Pods-Dogs App-Dogs AppUITests.debug.xcconfig */,
+				F489372DE07440DECC30E01E /* Pods-Dogs App-Dogs AppUITests.release.xcconfig */,
+				6F04D330F9C19678B7A675C9 /* Pods-Dogs AppTests.debug.xcconfig */,
+				A4F6DB2CB32E7DD2AD6154AB /* Pods-Dogs AppTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7278DBDF2D3FAEEE003F8C57 /* Dogs App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7278DC0A2D3FAEF0003F8C57 /* Build configuration list for PBXNativeTarget "Dogs App" */;
+			buildPhases = (
+				BEF09A816F65BB9829830154 /* [CP] Check Pods Manifest.lock */,
+				7278DBDC2D3FAEEE003F8C57 /* Sources */,
+				7278DBDD2D3FAEEE003F8C57 /* Frameworks */,
+				7278DBDE2D3FAEEE003F8C57 /* Resources */,
+				AD4AFFEB4ECA81C9FEE29B5B /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Dogs App";
+			productName = "Dogs App";
+			productReference = 7278DBE02D3FAEEE003F8C57 /* Dogs App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7278DBF52D3FAEF0003F8C57 /* Dogs AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7278DC0D2D3FAEF0003F8C57 /* Build configuration list for PBXNativeTarget "Dogs AppTests" */;
+			buildPhases = (
+				B1EAC47C1215354622D92B20 /* [CP] Check Pods Manifest.lock */,
+				7278DBF22D3FAEF0003F8C57 /* Sources */,
+				7278DBF32D3FAEF0003F8C57 /* Frameworks */,
+				7278DBF42D3FAEF0003F8C57 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7278DBF82D3FAEF0003F8C57 /* PBXTargetDependency */,
+			);
+			name = "Dogs AppTests";
+			productName = "Dogs AppTests";
+			productReference = 7278DBF62D3FAEF0003F8C57 /* Dogs AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7278DBFF2D3FAEF0003F8C57 /* Dogs AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7278DC102D3FAEF0003F8C57 /* Build configuration list for PBXNativeTarget "Dogs AppUITests" */;
+			buildPhases = (
+				A44CC271A63D5C85751A724C /* [CP] Check Pods Manifest.lock */,
+				7278DBFC2D3FAEF0003F8C57 /* Sources */,
+				7278DBFD2D3FAEF0003F8C57 /* Frameworks */,
+				7278DBFE2D3FAEF0003F8C57 /* Resources */,
+				963764543C229A027351CFB5 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7278DC022D3FAEF0003F8C57 /* PBXTargetDependency */,
+			);
+			name = "Dogs AppUITests";
+			productName = "Dogs AppUITests";
+			productReference = 7278DC002D3FAEF0003F8C57 /* Dogs AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7278DBD82D3FAEEE003F8C57 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7278DBDF2D3FAEEE003F8C57 = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					7278DBF52D3FAEF0003F8C57 = {
+						CreatedOnToolsVersion = 15.0.1;
+						TestTargetID = 7278DBDF2D3FAEEE003F8C57;
+					};
+					7278DBFF2D3FAEF0003F8C57 = {
+						CreatedOnToolsVersion = 15.0.1;
+						TestTargetID = 7278DBDF2D3FAEEE003F8C57;
+					};
+				};
+			};
+			buildConfigurationList = 7278DBDB2D3FAEEE003F8C57 /* Build configuration list for PBXProject "Dogs App" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7278DBD72D3FAEEE003F8C57;
+			productRefGroup = 7278DBE12D3FAEEE003F8C57 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7278DBDF2D3FAEEE003F8C57 /* Dogs App */,
+				7278DBF52D3FAEF0003F8C57 /* Dogs AppTests */,
+				7278DBFF2D3FAEF0003F8C57 /* Dogs AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7278DBDE2D3FAEEE003F8C57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7278DBF02D3FAEF0003F8C57 /* LaunchScreen.storyboard in Resources */,
+				7278DBED2D3FAEF0003F8C57 /* Assets.xcassets in Resources */,
+				7278DBEB2D3FAEEE003F8C57 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7278DBF42D3FAEF0003F8C57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7278DBFE2D3FAEF0003F8C57 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		963764543C229A027351CFB5 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Dogs App-Dogs AppUITests/Pods-Dogs App-Dogs AppUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Dogs App-Dogs AppUITests/Pods-Dogs App-Dogs AppUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Dogs App-Dogs AppUITests/Pods-Dogs App-Dogs AppUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A44CC271A63D5C85751A724C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Dogs App-Dogs AppUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AD4AFFEB4ECA81C9FEE29B5B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Dogs App/Pods-Dogs App-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Dogs App/Pods-Dogs App-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Dogs App/Pods-Dogs App-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B1EAC47C1215354622D92B20 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Dogs AppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BEF09A816F65BB9829830154 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Dogs App-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7278DBDC2D3FAEEE003F8C57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B262C4C82D411E4C008E3578 /* DogImagesModel.swift in Sources */,
+				7278DBE82D3FAEEE003F8C57 /* AllBreedsVC.swift in Sources */,
+				7278DC192D3FB593003F8C57 /* ApiManager.swift in Sources */,
+				7278DBE42D3FAEEE003F8C57 /* AppDelegate.swift in Sources */,
+				B262C4CA2D421F3D008E3578 /* UIViewControllerExtension.swift in Sources */,
+				B262C4C22D410D8D008E3578 /* CommonParams.swift in Sources */,
+				B262C4BB2D40F67C008E3578 /* BreedsResponseModel.swift in Sources */,
+				B262C4B32D40D63A008E3578 /* ConstantClass.swift in Sources */,
+				B2100D232D4395CA00AF6831 /* ErrorHandlerImpl.swift in Sources */,
+				B2100D1F2D42BAFB00AF6831 /* SelectBreedVC.swift in Sources */,
+				7278DC172D3FAFA5003F8C57 /* Api.swift in Sources */,
+				B262C4BE2D40F73B008E3578 /* AllBreedsVM.swift in Sources */,
+				B2100D2C2D43A02A00AF6831 /* SnackBarManager.swift in Sources */,
+				B2100D272D43965000AF6831 /* ResponseHandler.swift in Sources */,
+				B262C4C62D411D82008E3578 /* BreedImagesVM.swift in Sources */,
+				B262C4C42D411CD2008E3578 /* BreedImagesVC.swift in Sources */,
+				B262C4C02D40FF1D008E3578 /* ViewControllerHelper.swift in Sources */,
+				B262C4B92D40F4BD008E3578 /* ExtensionClass.swift in Sources */,
+				B2100D152D42507F00AF6831 /* DogsDatabase.xcdatamodeld in Sources */,
+				7278DBE62D3FAEEE003F8C57 /* SceneDelegate.swift in Sources */,
+				B2100D212D42BB5300AF6831 /* SelectBreedTVC.swift in Sources */,
+				B262C4B62D40F434008E3578 /* AllBreedsCVC.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7278DBF22D3FAEF0003F8C57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7278DBFB2D3FAEF0003F8C57 /* Dogs_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7278DBFC2D3FAEF0003F8C57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7278DC072D3FAEF0003F8C57 /* Dogs_AppUITestsLaunchTests.swift in Sources */,
+				7278DC052D3FAEF0003F8C57 /* Dogs_AppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7278DBF82D3FAEF0003F8C57 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7278DBDF2D3FAEEE003F8C57 /* Dogs App */;
+			targetProxy = 7278DBF72D3FAEF0003F8C57 /* PBXContainerItemProxy */;
+		};
+		7278DC022D3FAEF0003F8C57 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7278DBDF2D3FAEEE003F8C57 /* Dogs App */;
+			targetProxy = 7278DC012D3FAEF0003F8C57 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		7278DBE92D3FAEEE003F8C57 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7278DBEA2D3FAEEE003F8C57 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		7278DBEE2D3FAEF0003F8C57 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7278DBEF2D3FAEF0003F8C57 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		7278DC082D3FAEF0003F8C57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7278DC092D3FAEF0003F8C57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7278DC0B2D3FAEF0003F8C57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1ADF8D013F140D576E6D147D /* Pods-Dogs App.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Dogs App/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Dogs App";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "DemoIdentifier.Dogs-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7278DC0C2D3FAEF0003F8C57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 49D61E70B40542D415A69117 /* Pods-Dogs App.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Dogs App/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Dogs App";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "DemoIdentifier.Dogs-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7278DC0E2D3FAEF0003F8C57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6F04D330F9C19678B7A675C9 /* Pods-Dogs AppTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "DemoIdentifier.Dogs-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dogs App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Dogs App";
+			};
+			name = Debug;
+		};
+		7278DC0F2D3FAEF0003F8C57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A4F6DB2CB32E7DD2AD6154AB /* Pods-Dogs AppTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "DemoIdentifier.Dogs-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dogs App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Dogs App";
+			};
+			name = Release;
+		};
+		7278DC112D3FAEF0003F8C57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 03BF5FA3715336EAB97D79EE /* Pods-Dogs App-Dogs AppUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "DemoIdentifier.Dogs-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Dogs App";
+			};
+			name = Debug;
+		};
+		7278DC122D3FAEF0003F8C57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F489372DE07440DECC30E01E /* Pods-Dogs App-Dogs AppUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "DemoIdentifier.Dogs-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Dogs App";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7278DBDB2D3FAEEE003F8C57 /* Build configuration list for PBXProject "Dogs App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7278DC082D3FAEF0003F8C57 /* Debug */,
+				7278DC092D3FAEF0003F8C57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7278DC0A2D3FAEF0003F8C57 /* Build configuration list for PBXNativeTarget "Dogs App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7278DC0B2D3FAEF0003F8C57 /* Debug */,
+				7278DC0C2D3FAEF0003F8C57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7278DC0D2D3FAEF0003F8C57 /* Build configuration list for PBXNativeTarget "Dogs AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7278DC0E2D3FAEF0003F8C57 /* Debug */,
+				7278DC0F2D3FAEF0003F8C57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7278DC102D3FAEF0003F8C57 /* Build configuration list for PBXNativeTarget "Dogs AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7278DC112D3FAEF0003F8C57 /* Debug */,
+				7278DC122D3FAEF0003F8C57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		B2100D132D42507F00AF6831 /* DogsDatabase.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				B2100D142D42507F00AF6831 /* DogsDatabase.xcdatamodel */,
+			);
+			currentVersion = B2100D142D42507F00AF6831 /* DogsDatabase.xcdatamodel */;
+			path = DogsDatabase.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 7278DBD82D3FAEEE003F8C57 /* Project object */;
+}
